@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 11",
-  "lastUpdated": 1795961896696,
+  "lastUpdated": 1795971287335,
   "matches": [
     {
       "date": "Kamis, 26 Nov",
@@ -95,7 +95,7 @@
       "scoreOrTime": "1 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 17
     },
@@ -107,7 +107,7 @@
       "scoreOrTime": "2 - 1",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 18
     },
@@ -119,7 +119,7 @@
       "scoreOrTime": "3 - 2",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 19
     },
