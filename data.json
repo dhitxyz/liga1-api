@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 11",
-  "lastUpdated": 1795949116204,
+  "lastUpdated": 1795953661263,
   "matches": [
     {
       "date": "Kamis, 26 Nov",
@@ -116,8 +116,8 @@
       "isoDate": "2026-11-29",
       "homeTeam": "Borneo FC",
       "awayTeam": "Persik Kediri",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
