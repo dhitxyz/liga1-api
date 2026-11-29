@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 11",
-  "lastUpdated": 1795961452292,
+  "lastUpdated": 1795961896696,
   "matches": [
     {
       "date": "Kamis, 26 Nov",
@@ -117,8 +117,8 @@
       "homeTeam": "Borneo FC",
       "awayTeam": "Persik Kediri",
       "scoreOrTime": "3 - 2",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 19
@@ -345,6 +345,17 @@
     },
     {
       "rank": 11,
+      "team": "Borneo FC",
+      "played": 11,
+      "won": 4,
+      "draw": 2,
+      "lost": 5,
+      "goalDiff": -2,
+      "points": 14,
+      "prevRank": 12
+    },
+    {
+      "rank": 12,
       "team": "Garudayaksa FC",
       "played": 11,
       "won": 4,
@@ -355,24 +366,13 @@
       "prevRank": 11
     },
     {
-      "rank": 12,
-      "team": "Borneo FC",
-      "played": 10,
-      "won": 3,
-      "draw": 2,
-      "lost": 5,
-      "goalDiff": -3,
-      "points": 11,
-      "prevRank": 12
-    },
-    {
       "rank": 13,
       "team": "Persik Kediri",
-      "played": 10,
+      "played": 11,
       "won": 3,
       "draw": 2,
-      "lost": 5,
-      "goalDiff": -5,
+      "lost": 6,
+      "goalDiff": -6,
       "points": 11,
       "prevRank": 13
     },
