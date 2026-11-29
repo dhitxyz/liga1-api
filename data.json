@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 11",
-  "lastUpdated": 1795961422947,
+  "lastUpdated": 1795961452292,
   "matches": [
     {
       "date": "Kamis, 26 Nov",
@@ -253,7 +253,7 @@
       "lost": 1,
       "goalDiff": 9,
       "points": 24,
-      "prevRank": 4
+      "prevRank": 2
     },
     {
       "rank": 3,
@@ -264,7 +264,7 @@
       "lost": 2,
       "goalDiff": 6,
       "points": 23,
-      "prevRank": 2
+      "prevRank": 3
     },
     {
       "rank": 4,
@@ -275,7 +275,7 @@
       "lost": 3,
       "goalDiff": 20,
       "points": 22,
-      "prevRank": 3
+      "prevRank": 4
     },
     {
       "rank": 5,
@@ -319,7 +319,7 @@
       "lost": 4,
       "goalDiff": 1,
       "points": 15,
-      "prevRank": 11
+      "prevRank": 8
     },
     {
       "rank": 9,
@@ -330,7 +330,7 @@
       "lost": 2,
       "goalDiff": -2,
       "points": 15,
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "rank": 10,
@@ -341,7 +341,7 @@
       "lost": 3,
       "goalDiff": 1,
       "points": 14,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "rank": 11,
@@ -352,7 +352,7 @@
       "lost": 5,
       "goalDiff": -7,
       "points": 14,
-      "prevRank": 10
+      "prevRank": 11
     },
     {
       "rank": 12,
