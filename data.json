@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 11",
-  "lastUpdated": 1795948805024,
+  "lastUpdated": 1795949116204,
   "matches": [
     {
       "date": "Kamis, 26 Nov",
@@ -93,8 +93,8 @@
       "homeTeam": "Arema FC",
       "awayTeam": "Persebaya",
       "scoreOrTime": "1 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 17
@@ -312,6 +312,17 @@
     },
     {
       "rank": 8,
+      "team": "Arema FC",
+      "played": 11,
+      "won": 4,
+      "draw": 3,
+      "lost": 4,
+      "goalDiff": 1,
+      "points": 15,
+      "prevRank": 11
+    },
+    {
+      "rank": 9,
       "team": "Bhayangkara FC",
       "played": 11,
       "won": 3,
@@ -322,18 +333,18 @@
       "prevRank": 8
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Persebaya",
-      "played": 10,
+      "played": 11,
       "won": 3,
       "draw": 5,
-      "lost": 2,
-      "goalDiff": 2,
+      "lost": 3,
+      "goalDiff": 1,
       "points": 14,
       "prevRank": 9
     },
     {
-      "rank": 10,
+      "rank": 11,
       "team": "Garudayaksa FC",
       "played": 11,
       "won": 4,
@@ -342,17 +353,6 @@
       "goalDiff": -7,
       "points": 14,
       "prevRank": 10
-    },
-    {
-      "rank": 11,
-      "team": "Arema FC",
-      "played": 10,
-      "won": 3,
-      "draw": 3,
-      "lost": 4,
-      "goalDiff": 0,
-      "points": 12,
-      "prevRank": 11
     },
     {
       "rank": 12,
