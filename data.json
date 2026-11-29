@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 11",
-  "lastUpdated": 1795941057334,
+  "lastUpdated": 1795941736611,
   "matches": [
     {
       "date": "Kamis, 26 Nov",
@@ -92,7 +92,7 @@
       "isoDate": "2026-11-29",
       "homeTeam": "Arema FC",
       "awayTeam": "Persebaya",
-      "scoreOrTime": "0 - 0",
+      "scoreOrTime": "1 - 0",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
