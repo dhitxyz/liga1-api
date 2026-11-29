@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 11",
-  "lastUpdated": 1795948616271,
+  "lastUpdated": 1795948805024,
   "matches": [
     {
       "date": "Kamis, 26 Nov",
@@ -105,8 +105,8 @@
       "homeTeam": "Persita",
       "awayTeam": "Persib Bandung",
       "scoreOrTime": "2 - 1",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 18
@@ -246,6 +246,17 @@
     },
     {
       "rank": 2,
+      "team": "Persita",
+      "played": 11,
+      "won": 7,
+      "draw": 3,
+      "lost": 1,
+      "goalDiff": 9,
+      "points": 24,
+      "prevRank": 4
+    },
+    {
+      "rank": 3,
       "team": "Dewa United",
       "played": 11,
       "won": 7,
@@ -256,7 +267,7 @@
       "prevRank": 2
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "Bali United",
       "played": 11,
       "won": 7,
@@ -265,17 +276,6 @@
       "goalDiff": 20,
       "points": 22,
       "prevRank": 3
-    },
-    {
-      "rank": 4,
-      "team": "Persita",
-      "played": 10,
-      "won": 6,
-      "draw": 3,
-      "lost": 1,
-      "goalDiff": 8,
-      "points": 21,
-      "prevRank": 4
     },
     {
       "rank": 5,
@@ -291,11 +291,11 @@
     {
       "rank": 6,
       "team": "Persib Bandung",
-      "played": 10,
+      "played": 11,
       "won": 6,
       "draw": 1,
-      "lost": 3,
-      "goalDiff": 7,
+      "lost": 4,
+      "goalDiff": 6,
       "points": 19,
       "prevRank": 6
     },
