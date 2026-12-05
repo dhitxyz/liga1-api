@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 12",
-  "lastUpdated": 1796480177725,
+  "lastUpdated": 1796480885929,
   "matches": [
     {
       "date": "Jumat, 4 Des",
@@ -13,7 +13,7 @@
       "isFinished": true,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 9
+      "fixtureOrder": 8
     },
     {
       "date": "Jumat, 4 Des",
@@ -25,7 +25,7 @@
       "isFinished": true,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 10
+      "fixtureOrder": 9
     },
     {
       "date": "Jumat, 4 Des",
@@ -37,7 +37,7 @@
       "isFinished": true,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 11
+      "fixtureOrder": 10
     },
     {
       "date": "Jumat, 4 Des",
@@ -49,7 +49,7 @@
       "isFinished": true,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 12
+      "fixtureOrder": 11
     },
     {
       "date": "Sabtu, 5 Des",
@@ -61,7 +61,7 @@
       "isFinished": true,
       "isToday": true,
       "time": "16:30",
-      "fixtureOrder": 13
+      "fixtureOrder": 12
     },
     {
       "date": "Sabtu, 5 Des",
@@ -73,7 +73,7 @@
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
-      "fixtureOrder": 14
+      "fixtureOrder": 13
     },
     {
       "date": "Sabtu, 5 Des",
@@ -85,7 +85,7 @@
       "isFinished": true,
       "isToday": true,
       "time": "20:00",
-      "fixtureOrder": 15
+      "fixtureOrder": 14
     },
     {
       "date": "Minggu, 6 Des",
@@ -97,7 +97,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 16
+      "fixtureOrder": 15
     },
     {
       "date": "Minggu, 6 Des",
@@ -109,7 +109,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 17
+      "fixtureOrder": 16
     },
     {
       "date": "Selasa, 8 Des",
@@ -162,18 +162,6 @@
     {
       "date": "Rabu, 9 Des",
       "isoDate": "2026-12-09",
-      "homeTeam": "PSIM Yogyakarta",
-      "awayTeam": "PSS Sleman",
-      "scoreOrTime": "16:30",
-      "status": "",
-      "isFinished": false,
-      "isToday": false,
-      "time": "16:30",
-      "fixtureOrder": 5
-    },
-    {
-      "date": "Rabu, 9 Des",
-      "isoDate": "2026-12-09",
       "homeTeam": "Bhayangkara FC",
       "awayTeam": "Garudayaksa FC",
       "scoreOrTime": "20:00",
@@ -181,7 +169,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 6
+      "fixtureOrder": 5
     },
     {
       "date": "Rabu, 9 Des",
@@ -193,7 +181,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 7
+      "fixtureOrder": 6
     },
     {
       "date": "Kamis, 10 Des",
@@ -205,7 +193,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 8
+      "fixtureOrder": 7
     }
   ],
   "standings": [
