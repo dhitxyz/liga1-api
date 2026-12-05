@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 12",
-  "lastUpdated": 1796480948851,
+  "lastUpdated": 1796481194947,
   "matches": [
     {
       "date": "Jumat, 4 Des",
@@ -299,6 +299,17 @@
     },
     {
       "rank": 9,
+      "team": "Borneo FC",
+      "played": 12,
+      "won": 5,
+      "draw": 2,
+      "lost": 5,
+      "goalDiff": 0,
+      "points": 17,
+      "prevRank": 11
+    },
+    {
+      "rank": 10,
       "team": "Bhayangkara FC",
       "played": 12,
       "won": 3,
@@ -309,7 +320,7 @@
       "prevRank": 8
     },
     {
-      "rank": 10,
+      "rank": 11,
       "team": "Persebaya",
       "played": 11,
       "won": 3,
@@ -318,17 +329,6 @@
       "goalDiff": 1,
       "points": 14,
       "prevRank": 10
-    },
-    {
-      "rank": 11,
-      "team": "Borneo FC",
-      "played": 11,
-      "won": 4,
-      "draw": 2,
-      "lost": 5,
-      "goalDiff": -2,
-      "points": 14,
-      "prevRank": 11
     },
     {
       "rank": 12,
@@ -344,11 +344,11 @@
     {
       "rank": 13,
       "team": "Garudayaksa FC",
-      "played": 11,
+      "played": 12,
       "won": 4,
       "draw": 2,
-      "lost": 5,
-      "goalDiff": -7,
+      "lost": 6,
+      "goalDiff": -9,
       "points": 14,
       "prevRank": 13
     },
