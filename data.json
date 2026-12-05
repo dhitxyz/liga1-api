@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 12",
-  "lastUpdated": 1796456849890,
+  "lastUpdated": 1796459438899,
   "matches": [
     {
       "date": "Jumat, 4 Des",
@@ -56,8 +56,8 @@
       "isoDate": "2026-12-05",
       "homeTeam": "Persijap Jepara",
       "awayTeam": "Arema FC",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
