@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 12",
-  "lastUpdated": 1796481257898,
+  "lastUpdated": 1796488460888,
   "matches": [
     {
       "date": "Jumat, 4 Des",
@@ -59,7 +59,7 @@
       "scoreOrTime": "2 - 4",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 13
     },
@@ -71,7 +71,7 @@
       "scoreOrTime": "0 - 2",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 14
     },
@@ -83,7 +83,7 @@
       "scoreOrTime": "1 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 15
     },
@@ -93,9 +93,9 @@
       "homeTeam": "Persebaya",
       "awayTeam": "Persib Bandung",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 16
     },
@@ -105,9 +105,9 @@
       "homeTeam": "PSS Sleman",
       "awayTeam": "Persita",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
     },
