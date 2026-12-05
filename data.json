@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 12",
-  "lastUpdated": 1796478228088,
+  "lastUpdated": 1796479590665,
   "matches": [
     {
       "date": "Jumat, 4 Des",
@@ -81,8 +81,8 @@
       "homeTeam": "Java United",
       "awayTeam": "PSIM Yogyakarta",
       "scoreOrTime": "1 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 15
@@ -277,6 +277,17 @@
     },
     {
       "rank": 7,
+      "team": "Java United",
+      "played": 12,
+      "won": 5,
+      "draw": 5,
+      "lost": 2,
+      "goalDiff": 4,
+      "points": 18,
+      "prevRank": 9
+    },
+    {
+      "rank": 8,
       "team": "Arema FC",
       "played": 12,
       "won": 5,
@@ -287,7 +298,7 @@
       "prevRank": 7
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": "Bhayangkara FC",
       "played": 12,
       "won": 3,
@@ -296,17 +307,6 @@
       "goalDiff": -2,
       "points": 16,
       "prevRank": 8
-    },
-    {
-      "rank": 9,
-      "team": "Java United",
-      "played": 11,
-      "won": 4,
-      "draw": 5,
-      "lost": 2,
-      "goalDiff": 3,
-      "points": 15,
-      "prevRank": 9
     },
     {
       "rank": 10,
@@ -377,11 +377,11 @@
     {
       "rank": 16,
       "team": "PSIM Yogyakarta",
-      "played": 11,
+      "played": 12,
       "won": 2,
       "draw": 3,
-      "lost": 6,
-      "goalDiff": -7,
+      "lost": 7,
+      "goalDiff": -8,
       "points": 9,
       "prevRank": 16
     },
