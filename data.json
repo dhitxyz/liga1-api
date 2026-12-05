@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 12",
-  "lastUpdated": 1796481194947,
+  "lastUpdated": 1796481257898,
   "matches": [
     {
       "date": "Jumat, 4 Des",
@@ -69,8 +69,8 @@
       "homeTeam": "Garudayaksa FC",
       "awayTeam": "Borneo FC",
       "scoreOrTime": "0 - 2",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 14
