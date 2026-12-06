@@ -1,116 +1,8 @@
 {
   "season": "2026/2027",
-  "round": "Pekan 12",
-  "lastUpdated": 1796566853590,
+  "round": "Pekan 13",
+  "lastUpdated": 1796576528242,
   "matches": [
-    {
-      "date": "Jumat, 4 Des",
-      "isoDate": "2026-12-04",
-      "homeTeam": "Persik Kediri",
-      "awayTeam": "Isenmulang Kalteng",
-      "scoreOrTime": "4 - 2",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "16:30",
-      "fixtureOrder": 9
-    },
-    {
-      "date": "Jumat, 4 Des",
-      "isoDate": "2026-12-04",
-      "homeTeam": "Bali United",
-      "awayTeam": "PSM Makassar",
-      "scoreOrTime": "1 - 1",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "16:30",
-      "fixtureOrder": 10
-    },
-    {
-      "date": "Jumat, 4 Des",
-      "isoDate": "2026-12-04",
-      "homeTeam": "Dewa United",
-      "awayTeam": "Madura United",
-      "scoreOrTime": "1 - 1",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 11
-    },
-    {
-      "date": "Jumat, 4 Des",
-      "isoDate": "2026-12-04",
-      "homeTeam": "Bhayangkara FC",
-      "awayTeam": "Persija Jakarta",
-      "scoreOrTime": "0 - 0",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 12
-    },
-    {
-      "date": "Sabtu, 5 Des",
-      "isoDate": "2026-12-05",
-      "homeTeam": "Persijap Jepara",
-      "awayTeam": "Arema FC",
-      "scoreOrTime": "2 - 4",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "16:30",
-      "fixtureOrder": 13
-    },
-    {
-      "date": "Sabtu, 5 Des",
-      "isoDate": "2026-12-05",
-      "homeTeam": "Garudayaksa FC",
-      "awayTeam": "Borneo FC",
-      "scoreOrTime": "0 - 2",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 14
-    },
-    {
-      "date": "Sabtu, 5 Des",
-      "isoDate": "2026-12-05",
-      "homeTeam": "Java United",
-      "awayTeam": "PSIM Yogyakarta",
-      "scoreOrTime": "1 - 0",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 15
-    },
-    {
-      "date": "Minggu, 6 Des",
-      "isoDate": "2026-12-06",
-      "homeTeam": "Persebaya",
-      "awayTeam": "Persib Bandung",
-      "scoreOrTime": "1 - 3",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": true,
-      "time": "16:30",
-      "fixtureOrder": 16
-    },
-    {
-      "date": "Minggu, 6 Des",
-      "isoDate": "2026-12-06",
-      "homeTeam": "PSS Sleman",
-      "awayTeam": "Persita",
-      "scoreOrTime": "3 - 2",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": true,
-      "time": "20:00",
-      "fixtureOrder": 17
-    },
     {
       "date": "Selasa, 8 Des",
       "isoDate": "2026-12-08",
@@ -121,7 +13,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 1
+      "fixtureOrder": 10
     },
     {
       "date": "Selasa, 8 Des",
@@ -133,7 +25,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 2
+      "fixtureOrder": 11
     },
     {
       "date": "Selasa, 8 Des",
@@ -145,7 +37,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 3
+      "fixtureOrder": 12
     },
     {
       "date": "Rabu, 9 Des",
@@ -157,7 +49,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 4
+      "fixtureOrder": 13
     },
     {
       "date": "Rabu, 9 Des",
@@ -169,7 +61,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 5
+      "fixtureOrder": 14
     },
     {
       "date": "Rabu, 9 Des",
@@ -181,7 +73,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 6
+      "fixtureOrder": 15
     },
     {
       "date": "Rabu, 9 Des",
@@ -193,7 +85,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 7
+      "fixtureOrder": 16
     },
     {
       "date": "Kamis, 10 Des",
@@ -205,7 +97,115 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
+      "fixtureOrder": 17
+    },
+    {
+      "date": "Sabtu, 12 Des",
+      "isoDate": "2026-12-12",
+      "homeTeam": "Madura United",
+      "awayTeam": "Isenmulang Kalteng",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 1
+    },
+    {
+      "date": "Sabtu, 12 Des",
+      "isoDate": "2026-12-12",
+      "homeTeam": "Persija Jakarta",
+      "awayTeam": "Bali United",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
+      "fixtureOrder": 2
+    },
+    {
+      "date": "Minggu, 13 Des",
+      "isoDate": "2026-12-13",
+      "homeTeam": "Java United",
+      "awayTeam": "PSM Makassar",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 3
+    },
+    {
+      "date": "Minggu, 13 Des",
+      "isoDate": "2026-12-13",
+      "homeTeam": "Borneo FC",
+      "awayTeam": "Persebaya",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
+      "fixtureOrder": 4
+    },
+    {
+      "date": "Minggu, 13 Des",
+      "isoDate": "2026-12-13",
+      "homeTeam": "Garudayaksa FC",
+      "awayTeam": "Dewa United",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
+      "fixtureOrder": 5
+    },
+    {
+      "date": "Senin, 14 Des",
+      "isoDate": "2026-12-14",
+      "homeTeam": "PSIM Yogyakarta",
+      "awayTeam": "Arema FC",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 6
+    },
+    {
+      "date": "Senin, 14 Des",
+      "isoDate": "2026-12-14",
+      "homeTeam": "Persita",
+      "awayTeam": "Bhayangkara FC",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 7
+    },
+    {
+      "date": "Senin, 14 Des",
+      "isoDate": "2026-12-14",
+      "homeTeam": "Persik Kediri",
+      "awayTeam": "Persijap Jepara",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
       "fixtureOrder": 8
+    },
+    {
+      "date": "Senin, 14 Des",
+      "isoDate": "2026-12-14",
+      "homeTeam": "Persib Bandung",
+      "awayTeam": "PSS Sleman",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
+      "fixtureOrder": 9
     }
   ],
   "standings": [
