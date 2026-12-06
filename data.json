@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 12",
-  "lastUpdated": 1796551952512,
+  "lastUpdated": 1796555410107,
   "matches": [
     {
       "date": "Jumat, 4 Des",
@@ -93,8 +93,8 @@
       "homeTeam": "Persebaya",
       "awayTeam": "Persib Bandung",
       "scoreOrTime": "1 - 3",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 16
@@ -255,6 +255,17 @@
     },
     {
       "rank": 5,
+      "team": "Persib Bandung",
+      "played": 12,
+      "won": 7,
+      "draw": 1,
+      "lost": 4,
+      "goalDiff": 8,
+      "points": 22,
+      "prevRank": 6
+    },
+    {
+      "rank": 6,
       "team": "Madura United",
       "played": 12,
       "won": 6,
@@ -263,17 +274,6 @@
       "goalDiff": 5,
       "points": 21,
       "prevRank": 5
-    },
-    {
-      "rank": 6,
-      "team": "Persib Bandung",
-      "played": 11,
-      "won": 6,
-      "draw": 1,
-      "lost": 4,
-      "goalDiff": 6,
-      "points": 19,
-      "prevRank": 6
     },
     {
       "rank": 7,
@@ -322,11 +322,11 @@
     {
       "rank": 11,
       "team": "Persebaya",
-      "played": 11,
+      "played": 12,
       "won": 3,
       "draw": 5,
-      "lost": 3,
-      "goalDiff": 1,
+      "lost": 4,
+      "goalDiff": -1,
       "points": 14,
       "prevRank": 10
     },
