@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796662469742,
+  "lastUpdated": 1796675648994,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -18,8 +18,8 @@
     {
       "date": "Selasa, 8 Des",
       "isoDate": "2026-12-08",
-      "homeTeam": "Madura United",
-      "awayTeam": "Bali United",
+      "homeTeam": "Isenmulang Kalteng",
+      "awayTeam": "Persija Jakarta",
       "scoreOrTime": "20:00",
       "status": "Hari Ini",
       "isFinished": false,
@@ -30,8 +30,8 @@
     {
       "date": "Selasa, 8 Des",
       "isoDate": "2026-12-08",
-      "homeTeam": "Isenmulang Kalteng",
-      "awayTeam": "Persija Jakarta",
+      "homeTeam": "Madura United",
+      "awayTeam": "Bali United",
       "scoreOrTime": "20:00",
       "status": "Hari Ini",
       "isFinished": false,
@@ -42,8 +42,8 @@
     {
       "date": "Rabu, 9 Des",
       "isoDate": "2026-12-09",
-      "homeTeam": "Arema FC",
-      "awayTeam": "Java United",
+      "homeTeam": "PSIM Yogyakarta",
+      "awayTeam": "PSS Sleman",
       "scoreOrTime": "16:30",
       "status": "",
       "isFinished": false,
@@ -54,8 +54,8 @@
     {
       "date": "Rabu, 9 Des",
       "isoDate": "2026-12-09",
-      "homeTeam": "PSIM Yogyakarta",
-      "awayTeam": "PSS Sleman",
+      "homeTeam": "Arema FC",
+      "awayTeam": "Java United",
       "scoreOrTime": "16:30",
       "status": "",
       "isFinished": false,
