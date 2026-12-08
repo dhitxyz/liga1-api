@@ -1,16 +1,16 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796718622552,
+  "lastUpdated": 1796727387877,
   "matches": [
     {
       "date": "Selasa, 8 Des",
       "isoDate": "2026-12-08",
       "homeTeam": "PSM Makassar",
       "awayTeam": "Persik Kediri",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "2 - 1",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 10
@@ -321,6 +321,17 @@
     },
     {
       "rank": 11,
+      "team": "PSM Makassar",
+      "played": 13,
+      "won": 3,
+      "draw": 6,
+      "lost": 4,
+      "goalDiff": -6,
+      "points": 15,
+      "prevRank": 14
+    },
+    {
+      "rank": 12,
       "team": "Persebaya",
       "played": 12,
       "won": 3,
@@ -331,18 +342,18 @@
       "prevRank": 11
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "Persik Kediri",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "draw": 2,
-      "lost": 6,
-      "goalDiff": -4,
+      "lost": 7,
+      "goalDiff": -5,
       "points": 14,
       "prevRank": 12
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "Garudayaksa FC",
       "played": 12,
       "won": 4,
@@ -351,17 +362,6 @@
       "goalDiff": -9,
       "points": 14,
       "prevRank": 13
-    },
-    {
-      "rank": 14,
-      "team": "PSM Makassar",
-      "played": 12,
-      "won": 2,
-      "draw": 6,
-      "lost": 4,
-      "goalDiff": -7,
-      "points": 12,
-      "prevRank": 14
     },
     {
       "rank": 15,
