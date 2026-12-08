@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796741469010,
+  "lastUpdated": 1796747828389,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -11,7 +11,7 @@
       "scoreOrTime": "2 - 1",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 10
     },
@@ -23,7 +23,7 @@
       "scoreOrTime": "2 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 11
     },
@@ -32,10 +32,10 @@
       "isoDate": "2026-12-08",
       "homeTeam": "Isenmulang Kalteng",
       "awayTeam": "Persija Jakarta",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
-      "isFinished": false,
-      "isToday": true,
+      "scoreOrTime": "1 - 0",
+      "status": "FT",
+      "isFinished": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 12
     },
@@ -45,9 +45,9 @@
       "homeTeam": "Arema FC",
       "awayTeam": "Java United",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 13
     },
@@ -57,9 +57,9 @@
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "PSS Sleman",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 14
     },
@@ -69,9 +69,9 @@
       "homeTeam": "Bhayangkara FC",
       "awayTeam": "Garudayaksa FC",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 15
     },
@@ -81,9 +81,9 @@
       "homeTeam": "Persebaya",
       "awayTeam": "Dewa United",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 16
     },
@@ -212,11 +212,11 @@
     {
       "rank": 1,
       "team": "Persija Jakarta",
-      "played": 12,
+      "played": 13,
       "won": 8,
       "draw": 2,
-      "lost": 2,
-      "goalDiff": 15,
+      "lost": 3,
+      "goalDiff": 14,
       "points": 26,
       "prevRank": 1
     },
@@ -366,12 +366,12 @@
     {
       "rank": 15,
       "team": "Isenmulang Kalteng",
-      "played": 12,
-      "won": 3,
+      "played": 13,
+      "won": 4,
       "draw": 3,
       "lost": 6,
-      "goalDiff": -12,
-      "points": 10,
+      "goalDiff": -11,
+      "points": 13,
       "prevRank": 15
     },
     {
