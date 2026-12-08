@@ -1,15 +1,15 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796682851193,
+  "lastUpdated": 1796718622552,
   "matches": [
     {
       "date": "Selasa, 8 Des",
       "isoDate": "2026-12-08",
       "homeTeam": "PSM Makassar",
       "awayTeam": "Persik Kediri",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
