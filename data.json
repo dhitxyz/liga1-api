@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796824503269,
+  "lastUpdated": 1796825192085,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -69,8 +69,8 @@
       "homeTeam": "Bhayangkara FC",
       "awayTeam": "Garudayaksa FC",
       "scoreOrTime": "2 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 15
@@ -288,6 +288,17 @@
     },
     {
       "rank": 8,
+      "team": "Bhayangkara FC",
+      "played": 13,
+      "won": 4,
+      "draw": 7,
+      "lost": 2,
+      "goalDiff": 0,
+      "points": 19,
+      "prevRank": 10
+    },
+    {
+      "rank": 9,
       "team": "Arema FC",
       "played": 13,
       "won": 5,
@@ -298,7 +309,7 @@
       "prevRank": 8
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Borneo FC",
       "played": 12,
       "won": 5,
@@ -307,17 +318,6 @@
       "goalDiff": 0,
       "points": 17,
       "prevRank": 9
-    },
-    {
-      "rank": 10,
-      "team": "Bhayangkara FC",
-      "played": 12,
-      "won": 3,
-      "draw": 7,
-      "lost": 2,
-      "goalDiff": -2,
-      "points": 16,
-      "prevRank": 10
     },
     {
       "rank": 11,
@@ -355,11 +355,11 @@
     {
       "rank": 14,
       "team": "Garudayaksa FC",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "draw": 2,
-      "lost": 6,
-      "goalDiff": -9,
+      "lost": 7,
+      "goalDiff": -11,
       "points": 14,
       "prevRank": 14
     },
