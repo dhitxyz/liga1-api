@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796806351086,
+  "lastUpdated": 1796806415034,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -13,7 +13,7 @@
       "isFinished": true,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 9
+      "fixtureOrder": 10
     },
     {
       "date": "Selasa, 8 Des",
@@ -25,7 +25,7 @@
       "isFinished": true,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 10
+      "fixtureOrder": 11
     },
     {
       "date": "Selasa, 8 Des",
@@ -37,7 +37,7 @@
       "isFinished": true,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 11
+      "fixtureOrder": 12
     },
     {
       "date": "Rabu, 9 Des",
@@ -49,7 +49,7 @@
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
-      "fixtureOrder": 12
+      "fixtureOrder": 13
     },
     {
       "date": "Rabu, 9 Des",
@@ -61,7 +61,7 @@
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
-      "fixtureOrder": 13
+      "fixtureOrder": 14
     },
     {
       "date": "Rabu, 9 Des",
@@ -73,7 +73,7 @@
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
-      "fixtureOrder": 14
+      "fixtureOrder": 15
     },
     {
       "date": "Rabu, 9 Des",
@@ -85,7 +85,7 @@
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
-      "fixtureOrder": 15
+      "fixtureOrder": 16
     },
     {
       "date": "Kamis, 10 Des",
@@ -97,7 +97,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 16
+      "fixtureOrder": 17
     },
     {
       "date": "Sabtu, 12 Des",
@@ -174,6 +174,18 @@
     {
       "date": "Senin, 14 Des",
       "isoDate": "2026-12-14",
+      "homeTeam": "Persita",
+      "awayTeam": "Bhayangkara FC",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 7
+    },
+    {
+      "date": "Senin, 14 Des",
+      "isoDate": "2026-12-14",
       "homeTeam": "Persik Kediri",
       "awayTeam": "Persijap Jepara",
       "scoreOrTime": "20:00",
@@ -181,7 +193,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 7
+      "fixtureOrder": 8
     },
     {
       "date": "Senin, 14 Des",
@@ -193,7 +205,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 8
+      "fixtureOrder": 9
     }
   ],
   "standings": [
