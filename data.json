@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796822264544,
+  "lastUpdated": 1796824503269,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -81,8 +81,8 @@
       "homeTeam": "Persebaya",
       "awayTeam": "Dewa United",
       "scoreOrTime": "0 - 3",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 16
@@ -211,6 +211,17 @@
   "standings": [
     {
       "rank": 1,
+      "team": "Dewa United",
+      "played": 13,
+      "won": 8,
+      "draw": 3,
+      "lost": 2,
+      "goalDiff": 9,
+      "points": 27,
+      "prevRank": 4
+    },
+    {
+      "rank": 2,
       "team": "Persija Jakarta",
       "played": 13,
       "won": 8,
@@ -221,7 +232,7 @@
       "prevRank": 1
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Persita",
       "played": 12,
       "won": 7,
@@ -232,7 +243,7 @@
       "prevRank": 2
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "Madura United",
       "played": 13,
       "won": 7,
@@ -241,17 +252,6 @@
       "goalDiff": 7,
       "points": 24,
       "prevRank": 3
-    },
-    {
-      "rank": 4,
-      "team": "Dewa United",
-      "played": 12,
-      "won": 7,
-      "draw": 3,
-      "lost": 2,
-      "goalDiff": 6,
-      "points": 24,
-      "prevRank": 4
     },
     {
       "rank": 5,
@@ -333,11 +333,11 @@
     {
       "rank": 12,
       "team": "Persebaya",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "draw": 5,
-      "lost": 4,
-      "goalDiff": -1,
+      "lost": 5,
+      "goalDiff": -4,
       "points": 14,
       "prevRank": 12
     },
