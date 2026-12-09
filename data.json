@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796761234755,
+  "lastUpdated": 1796805046324,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -44,8 +44,8 @@
       "isoDate": "2026-12-09",
       "homeTeam": "Arema FC",
       "awayTeam": "Java United",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
@@ -56,8 +56,8 @@
       "isoDate": "2026-12-09",
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "PSS Sleman",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
