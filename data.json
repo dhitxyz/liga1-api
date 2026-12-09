@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796816461152,
+  "lastUpdated": 1796817620636,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -68,8 +68,8 @@
       "isoDate": "2026-12-09",
       "homeTeam": "Bhayangkara FC",
       "awayTeam": "Garudayaksa FC",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
@@ -80,8 +80,8 @@
       "isoDate": "2026-12-09",
       "homeTeam": "Persebaya",
       "awayTeam": "Dewa United",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
