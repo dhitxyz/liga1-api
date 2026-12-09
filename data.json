@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796806415034,
+  "lastUpdated": 1796806600754,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -56,7 +56,7 @@
       "isoDate": "2026-12-09",
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "PSS Sleman",
-      "scoreOrTime": "0 - 0",
+      "scoreOrTime": "1 - 0",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
