@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796805046324,
+  "lastUpdated": 1796805546895,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -44,7 +44,7 @@
       "isoDate": "2026-12-09",
       "homeTeam": "Arema FC",
       "awayTeam": "Java United",
-      "scoreOrTime": "0 - 0",
+      "scoreOrTime": "1 - 0",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
