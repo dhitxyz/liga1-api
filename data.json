@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796825192085,
+  "lastUpdated": 1796832395807,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -47,7 +47,7 @@
       "scoreOrTime": "0 - 3",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 13
     },
@@ -59,7 +59,7 @@
       "scoreOrTime": "2 - 1",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 14
     },
@@ -71,7 +71,7 @@
       "scoreOrTime": "2 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 15
     },
@@ -83,7 +83,7 @@
       "scoreOrTime": "0 - 3",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 16
     },
@@ -93,9 +93,9 @@
       "homeTeam": "Persijap Jepara",
       "awayTeam": "Persita",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
     },
