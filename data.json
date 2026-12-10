@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796908723254,
+  "lastUpdated": 1796911238340,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -93,8 +93,8 @@
       "homeTeam": "Persijap Jepara",
       "awayTeam": "Persita",
       "scoreOrTime": "0 - 3",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
@@ -211,6 +211,17 @@
   "standings": [
     {
       "rank": 1,
+      "team": "Persita",
+      "played": 13,
+      "won": 8,
+      "draw": 3,
+      "lost": 2,
+      "goalDiff": 11,
+      "points": 27,
+      "prevRank": 2
+    },
+    {
+      "rank": 2,
       "team": "Dewa United",
       "played": 13,
       "won": 8,
@@ -221,7 +232,7 @@
       "prevRank": 4
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Persija Jakarta",
       "played": 13,
       "won": 8,
@@ -230,17 +241,6 @@
       "goalDiff": 14,
       "points": 26,
       "prevRank": 1
-    },
-    {
-      "rank": 3,
-      "team": "Persita",
-      "played": 12,
-      "won": 7,
-      "draw": 3,
-      "lost": 2,
-      "goalDiff": 8,
-      "points": 24,
-      "prevRank": 2
     },
     {
       "rank": 4,
@@ -399,11 +399,11 @@
     {
       "rank": 18,
       "team": "Persijap Jepara",
-      "played": 12,
+      "played": 13,
       "won": 0,
       "draw": 2,
-      "lost": 10,
-      "goalDiff": -17,
+      "lost": 11,
+      "goalDiff": -20,
       "points": 2,
       "prevRank": 18
     }
