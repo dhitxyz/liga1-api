@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 13",
-  "lastUpdated": 1796912966556,
+  "lastUpdated": 1796918442235,
   "matches": [
     {
       "date": "Selasa, 8 Des",
@@ -95,7 +95,7 @@
       "scoreOrTime": "0 - 3",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 17
     },
