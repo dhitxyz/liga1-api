@@ -1,104 +1,8 @@
 {
   "season": "2026/2027",
-  "round": "Pekan 13",
-  "lastUpdated": 1796918442235,
+  "round": "Pekan 14",
+  "lastUpdated": 1796925645059,
   "matches": [
-    {
-      "date": "Selasa, 8 Des",
-      "isoDate": "2026-12-08",
-      "homeTeam": "PSM Makassar",
-      "awayTeam": "Persik Kediri",
-      "scoreOrTime": "2 - 1",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "16:30",
-      "fixtureOrder": 10
-    },
-    {
-      "date": "Selasa, 8 Des",
-      "isoDate": "2026-12-08",
-      "homeTeam": "Madura United",
-      "awayTeam": "Bali United",
-      "scoreOrTime": "2 - 0",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 11
-    },
-    {
-      "date": "Selasa, 8 Des",
-      "isoDate": "2026-12-08",
-      "homeTeam": "Isenmulang Kalteng",
-      "awayTeam": "Persija Jakarta",
-      "scoreOrTime": "1 - 0",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 12
-    },
-    {
-      "date": "Rabu, 9 Des",
-      "isoDate": "2026-12-09",
-      "homeTeam": "Arema FC",
-      "awayTeam": "Java United",
-      "scoreOrTime": "0 - 3",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "16:30",
-      "fixtureOrder": 13
-    },
-    {
-      "date": "Rabu, 9 Des",
-      "isoDate": "2026-12-09",
-      "homeTeam": "PSIM Yogyakarta",
-      "awayTeam": "PSS Sleman",
-      "scoreOrTime": "2 - 1",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "16:30",
-      "fixtureOrder": 14
-    },
-    {
-      "date": "Rabu, 9 Des",
-      "isoDate": "2026-12-09",
-      "homeTeam": "Bhayangkara FC",
-      "awayTeam": "Garudayaksa FC",
-      "scoreOrTime": "2 - 0",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 15
-    },
-    {
-      "date": "Rabu, 9 Des",
-      "isoDate": "2026-12-09",
-      "homeTeam": "Persebaya",
-      "awayTeam": "Dewa United",
-      "scoreOrTime": "0 - 3",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 16
-    },
-    {
-      "date": "Kamis, 10 Des",
-      "isoDate": "2026-12-10",
-      "homeTeam": "Persijap Jepara",
-      "awayTeam": "Persita",
-      "scoreOrTime": "0 - 3",
-      "status": "FT",
-      "isFinished": true,
-      "isToday": false,
-      "time": "20:00",
-      "fixtureOrder": 17
-    },
     {
       "date": "Sabtu, 12 Des",
       "isoDate": "2026-12-12",
@@ -109,7 +13,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 1
+      "fixtureOrder": 10
     },
     {
       "date": "Sabtu, 12 Des",
@@ -121,7 +25,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 2
+      "fixtureOrder": 11
     },
     {
       "date": "Minggu, 13 Des",
@@ -133,7 +37,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 3
+      "fixtureOrder": 12
     },
     {
       "date": "Minggu, 13 Des",
@@ -145,7 +49,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 4
+      "fixtureOrder": 13
     },
     {
       "date": "Minggu, 13 Des",
@@ -157,7 +61,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 5
+      "fixtureOrder": 14
     },
     {
       "date": "Senin, 14 Des",
@@ -169,7 +73,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 6
+      "fixtureOrder": 15
     },
     {
       "date": "Senin, 14 Des",
@@ -181,7 +85,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "16:30",
-      "fixtureOrder": 7
+      "fixtureOrder": 16
     },
     {
       "date": "Senin, 14 Des",
@@ -193,7 +97,7 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
-      "fixtureOrder": 8
+      "fixtureOrder": 17
     },
     {
       "date": "Senin, 14 Des",
@@ -205,6 +109,114 @@
       "isFinished": false,
       "isToday": false,
       "time": "20:00",
+      "fixtureOrder": 18
+    },
+    {
+      "date": "Rabu, 16 Des",
+      "isoDate": "2026-12-16",
+      "homeTeam": "Persija Jakarta",
+      "awayTeam": "Madura United",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 1
+    },
+    {
+      "date": "Kamis, 17 Des",
+      "isoDate": "2026-12-17",
+      "homeTeam": "PSM Makassar",
+      "awayTeam": "Garudayaksa FC",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 2
+    },
+    {
+      "date": "Kamis, 17 Des",
+      "isoDate": "2026-12-17",
+      "homeTeam": "Dewa United",
+      "awayTeam": "Isenmulang Kalteng",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
+      "fixtureOrder": 3
+    },
+    {
+      "date": "Jumat, 18 Des",
+      "isoDate": "2026-12-18",
+      "homeTeam": "Persik Kediri",
+      "awayTeam": "Java United",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 4
+    },
+    {
+      "date": "Jumat, 18 Des",
+      "isoDate": "2026-12-18",
+      "homeTeam": "PSS Sleman",
+      "awayTeam": "Persijap Jepara",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 5
+    },
+    {
+      "date": "Jumat, 18 Des",
+      "isoDate": "2026-12-18",
+      "homeTeam": "Persita",
+      "awayTeam": "Persebaya",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
+      "fixtureOrder": 6
+    },
+    {
+      "date": "Jumat, 18 Des",
+      "isoDate": "2026-12-18",
+      "homeTeam": "Bali United",
+      "awayTeam": "PSIM Yogyakarta",
+      "scoreOrTime": "20:00",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "20:00",
+      "fixtureOrder": 7
+    },
+    {
+      "date": "Minggu, 20 Des",
+      "isoDate": "2026-12-20",
+      "homeTeam": "Bhayangkara FC",
+      "awayTeam": "Borneo FC",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
+      "fixtureOrder": 8
+    },
+    {
+      "date": "Minggu, 20 Des",
+      "isoDate": "2026-12-20",
+      "homeTeam": "Arema FC",
+      "awayTeam": "Persib Bandung",
+      "scoreOrTime": "16:30",
+      "status": "",
+      "isFinished": false,
+      "isToday": false,
+      "time": "16:30",
       "fixtureOrder": 9
     }
   ],
@@ -218,7 +230,7 @@
       "lost": 2,
       "goalDiff": 11,
       "points": 27,
-      "prevRank": 2
+      "prevRank": 1
     },
     {
       "rank": 2,
@@ -229,7 +241,7 @@
       "lost": 2,
       "goalDiff": 9,
       "points": 27,
-      "prevRank": 4
+      "prevRank": 2
     },
     {
       "rank": 3,
@@ -240,7 +252,7 @@
       "lost": 3,
       "goalDiff": 14,
       "points": 26,
-      "prevRank": 1
+      "prevRank": 3
     },
     {
       "rank": 4,
@@ -251,7 +263,7 @@
       "lost": 3,
       "goalDiff": 7,
       "points": 24,
-      "prevRank": 3
+      "prevRank": 4
     },
     {
       "rank": 5,
@@ -295,7 +307,7 @@
       "lost": 2,
       "goalDiff": 0,
       "points": 19,
-      "prevRank": 10
+      "prevRank": 8
     },
     {
       "rank": 9,
@@ -306,7 +318,7 @@
       "lost": 5,
       "goalDiff": 0,
       "points": 18,
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "rank": 10,
@@ -317,7 +329,7 @@
       "lost": 5,
       "goalDiff": 0,
       "points": 17,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "rank": 11,
