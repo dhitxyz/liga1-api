@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797001697893,
+  "lastUpdated": 1797009402734,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -9,9 +9,9 @@
       "homeTeam": "Madura United",
       "awayTeam": "Isenmulang Kalteng",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 10
     },
@@ -21,9 +21,9 @@
       "homeTeam": "Persija Jakarta",
       "awayTeam": "Bali United",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 11
     },
