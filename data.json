@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797084563743,
+  "lastUpdated": 1797084747614,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -21,8 +21,8 @@
       "homeTeam": "Persija Jakarta",
       "awayTeam": "Bali United",
       "scoreOrTime": "3 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 11
@@ -223,6 +223,17 @@
   "standings": [
     {
       "rank": 1,
+      "team": "Persija Jakarta",
+      "played": 14,
+      "won": 9,
+      "draw": 2,
+      "lost": 3,
+      "goalDiff": 17,
+      "points": 29,
+      "prevRank": 3
+    },
+    {
+      "rank": 2,
       "team": "Persita",
       "played": 13,
       "won": 8,
@@ -233,7 +244,7 @@
       "prevRank": 1
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Dewa United",
       "played": 13,
       "won": 8,
@@ -242,17 +253,6 @@
       "goalDiff": 9,
       "points": 27,
       "prevRank": 2
-    },
-    {
-      "rank": 3,
-      "team": "Persija Jakarta",
-      "played": 13,
-      "won": 8,
-      "draw": 2,
-      "lost": 3,
-      "goalDiff": 14,
-      "points": 26,
-      "prevRank": 3
     },
     {
       "rank": 4,
@@ -268,11 +268,11 @@
     {
       "rank": 5,
       "team": "Bali United",
-      "played": 13,
+      "played": 14,
       "won": 7,
       "draw": 2,
-      "lost": 4,
-      "goalDiff": 18,
+      "lost": 5,
+      "goalDiff": 15,
       "points": 23,
       "prevRank": 5
     },
