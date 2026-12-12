@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797070332115,
+  "lastUpdated": 1797071976844,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -9,8 +9,8 @@
       "homeTeam": "Madura United",
       "awayTeam": "Isenmulang Kalteng",
       "scoreOrTime": "0 - 1",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 10
@@ -257,11 +257,11 @@
     {
       "rank": 4,
       "team": "Madura United",
-      "played": 13,
+      "played": 14,
       "won": 7,
       "draw": 3,
-      "lost": 3,
-      "goalDiff": 7,
+      "lost": 4,
+      "goalDiff": 6,
       "points": 24,
       "prevRank": 4
     },
@@ -333,6 +333,17 @@
     },
     {
       "rank": 11,
+      "team": "Isenmulang Kalteng",
+      "played": 14,
+      "won": 5,
+      "draw": 3,
+      "lost": 6,
+      "goalDiff": -10,
+      "points": 16,
+      "prevRank": 15
+    },
+    {
+      "rank": 12,
       "team": "PSM Makassar",
       "played": 13,
       "won": 3,
@@ -343,7 +354,7 @@
       "prevRank": 11
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "Persebaya",
       "played": 13,
       "won": 3,
@@ -354,7 +365,7 @@
       "prevRank": 12
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "Persik Kediri",
       "played": 13,
       "won": 4,
@@ -365,7 +376,7 @@
       "prevRank": 13
     },
     {
-      "rank": 14,
+      "rank": 15,
       "team": "Garudayaksa FC",
       "played": 13,
       "won": 4,
@@ -374,17 +385,6 @@
       "goalDiff": -11,
       "points": 14,
       "prevRank": 14
-    },
-    {
-      "rank": 15,
-      "team": "Isenmulang Kalteng",
-      "played": 13,
-      "won": 4,
-      "draw": 3,
-      "lost": 6,
-      "goalDiff": -11,
-      "points": 13,
-      "prevRank": 15
     },
     {
       "rank": 16,
