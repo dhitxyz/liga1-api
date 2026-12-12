@@ -1,15 +1,15 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797038858844,
+  "lastUpdated": 1797064220838,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
       "isoDate": "2026-12-12",
       "homeTeam": "Madura United",
       "awayTeam": "Isenmulang Kalteng",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
