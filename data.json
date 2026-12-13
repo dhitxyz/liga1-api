@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797158734356,
+  "lastUpdated": 1797159637954,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -290,11 +290,11 @@
     {
       "rank": 7,
       "team": "Java United",
-      "played": 13,
+      "played": 14,
       "won": 6,
       "draw": 5,
-      "lost": 2,
-      "goalDiff": 7,
+      "lost": 3,
+      "goalDiff": 6,
       "points": 21,
       "prevRank": 7
     },
@@ -322,6 +322,17 @@
     },
     {
       "rank": 10,
+      "team": "PSM Makassar",
+      "played": 14,
+      "won": 4,
+      "draw": 6,
+      "lost": 4,
+      "goalDiff": -5,
+      "points": 18,
+      "prevRank": 12
+    },
+    {
+      "rank": 11,
       "team": "Borneo FC",
       "played": 12,
       "won": 5,
@@ -332,7 +343,7 @@
       "prevRank": 10
     },
     {
-      "rank": 11,
+      "rank": 12,
       "team": "Isenmulang Kalteng",
       "played": 14,
       "won": 5,
@@ -341,17 +352,6 @@
       "goalDiff": -10,
       "points": 16,
       "prevRank": 11
-    },
-    {
-      "rank": 12,
-      "team": "PSM Makassar",
-      "played": 13,
-      "won": 3,
-      "draw": 6,
-      "lost": 4,
-      "goalDiff": -6,
-      "points": 15,
-      "prevRank": 12
     },
     {
       "rank": 13,
