@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797157018475,
+  "lastUpdated": 1797158734356,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -32,9 +32,9 @@
       "isoDate": "2026-12-13",
       "homeTeam": "Java United",
       "awayTeam": "PSM Makassar",
-      "scoreOrTime": "1 - 1",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "0 - 1",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 12
