@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797168553825,
+  "lastUpdated": 1797175247773,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -44,9 +44,9 @@
       "isoDate": "2026-12-13",
       "homeTeam": "Borneo FC",
       "awayTeam": "Persebaya",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "1 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 13
@@ -57,8 +57,8 @@
       "homeTeam": "Garudayaksa FC",
       "awayTeam": "Dewa United",
       "scoreOrTime": "0 - 6",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 14
@@ -223,6 +223,17 @@
   "standings": [
     {
       "rank": 1,
+      "team": "Dewa United",
+      "played": 14,
+      "won": 9,
+      "draw": 3,
+      "lost": 2,
+      "goalDiff": 15,
+      "points": 30,
+      "prevRank": 3
+    },
+    {
+      "rank": 2,
       "team": "Persija Jakarta",
       "played": 14,
       "won": 9,
@@ -233,7 +244,7 @@
       "prevRank": 1
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Persita",
       "played": 13,
       "won": 8,
@@ -242,17 +253,6 @@
       "goalDiff": 11,
       "points": 27,
       "prevRank": 2
-    },
-    {
-      "rank": 3,
-      "team": "Dewa United",
-      "played": 13,
-      "won": 8,
-      "draw": 3,
-      "lost": 2,
-      "goalDiff": 9,
-      "points": 27,
-      "prevRank": 3
     },
     {
       "rank": 4,
@@ -300,6 +300,17 @@
     },
     {
       "rank": 8,
+      "team": "Borneo FC",
+      "played": 13,
+      "won": 6,
+      "draw": 2,
+      "lost": 5,
+      "goalDiff": 1,
+      "points": 20,
+      "prevRank": 11
+    },
+    {
+      "rank": 9,
       "team": "Bhayangkara FC",
       "played": 13,
       "won": 4,
@@ -310,7 +321,7 @@
       "prevRank": 8
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Arema FC",
       "played": 13,
       "won": 5,
@@ -321,7 +332,7 @@
       "prevRank": 9
     },
     {
-      "rank": 10,
+      "rank": 11,
       "team": "PSM Makassar",
       "played": 14,
       "won": 4,
@@ -330,17 +341,6 @@
       "goalDiff": -5,
       "points": 18,
       "prevRank": 10
-    },
-    {
-      "rank": 11,
-      "team": "Borneo FC",
-      "played": 12,
-      "won": 5,
-      "draw": 2,
-      "lost": 5,
-      "goalDiff": 0,
-      "points": 17,
-      "prevRank": 11
     },
     {
       "rank": 12,
@@ -355,17 +355,6 @@
     },
     {
       "rank": 13,
-      "team": "Persebaya",
-      "played": 13,
-      "won": 3,
-      "draw": 5,
-      "lost": 5,
-      "goalDiff": -4,
-      "points": 14,
-      "prevRank": 13
-    },
-    {
-      "rank": 14,
       "team": "Persik Kediri",
       "played": 13,
       "won": 4,
@@ -376,13 +365,24 @@
       "prevRank": 14
     },
     {
+      "rank": 14,
+      "team": "Persebaya",
+      "played": 14,
+      "won": 3,
+      "draw": 5,
+      "lost": 6,
+      "goalDiff": -5,
+      "points": 14,
+      "prevRank": 13
+    },
+    {
       "rank": 15,
       "team": "Garudayaksa FC",
-      "played": 13,
+      "played": 14,
       "won": 4,
       "draw": 2,
-      "lost": 7,
-      "goalDiff": -11,
+      "lost": 8,
+      "goalDiff": -17,
       "points": 14,
       "prevRank": 15
     },
