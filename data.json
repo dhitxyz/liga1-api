@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797165921418,
+  "lastUpdated": 1797166843429,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -42,9 +42,9 @@
     {
       "date": "Minggu, 13 Des",
       "isoDate": "2026-12-13",
-      "homeTeam": "Borneo FC",
-      "awayTeam": "Persebaya",
-      "scoreOrTime": "0 - 0",
+      "homeTeam": "Garudayaksa FC",
+      "awayTeam": "Dewa United",
+      "scoreOrTime": "0 - 5",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
@@ -54,9 +54,9 @@
     {
       "date": "Minggu, 13 Des",
       "isoDate": "2026-12-13",
-      "homeTeam": "Garudayaksa FC",
-      "awayTeam": "Dewa United",
-      "scoreOrTime": "0 - 5",
+      "homeTeam": "Borneo FC",
+      "awayTeam": "Persebaya",
+      "scoreOrTime": "0 - 0",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
@@ -66,8 +66,8 @@
     {
       "date": "Senin, 14 Des",
       "isoDate": "2026-12-14",
-      "homeTeam": "PSIM Yogyakarta",
-      "awayTeam": "Arema FC",
+      "homeTeam": "Persita",
+      "awayTeam": "Bhayangkara FC",
       "scoreOrTime": "16:30",
       "status": "",
       "isFinished": false,
@@ -78,8 +78,8 @@
     {
       "date": "Senin, 14 Des",
       "isoDate": "2026-12-14",
-      "homeTeam": "Persita",
-      "awayTeam": "Bhayangkara FC",
+      "homeTeam": "PSIM Yogyakarta",
+      "awayTeam": "Arema FC",
       "scoreOrTime": "16:30",
       "status": "",
       "isFinished": false,
