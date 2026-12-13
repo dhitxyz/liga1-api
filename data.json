@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797175247773,
+  "lastUpdated": 1797182450713,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -35,7 +35,7 @@
       "scoreOrTime": "0 - 1",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 12
     },
@@ -47,7 +47,7 @@
       "scoreOrTime": "1 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 13
     },
@@ -59,7 +59,7 @@
       "scoreOrTime": "0 - 6",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 14
     },
@@ -69,9 +69,9 @@
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "Arema FC",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 15
     },
@@ -81,9 +81,9 @@
       "homeTeam": "Persita",
       "awayTeam": "Bhayangkara FC",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 16
     },
@@ -93,9 +93,9 @@
       "homeTeam": "Persik Kediri",
       "awayTeam": "Persijap Jepara",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
     },
@@ -105,9 +105,9 @@
       "homeTeam": "Persib Bandung",
       "awayTeam": "PSS Sleman",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 18
     },
