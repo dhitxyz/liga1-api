@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797205418002,
+  "lastUpdated": 1797237045284,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -68,8 +68,8 @@
       "isoDate": "2026-12-14",
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "Arema FC",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
@@ -80,8 +80,8 @@
       "isoDate": "2026-12-14",
       "homeTeam": "Persita",
       "awayTeam": "Bhayangkara FC",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
