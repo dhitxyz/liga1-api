@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797245553338,
+  "lastUpdated": 1797245679726,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -68,9 +68,9 @@
       "isoDate": "2026-12-14",
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "Arema FC",
-      "scoreOrTime": "3 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "2 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 15
@@ -323,11 +323,11 @@
     {
       "rank": 10,
       "team": "Arema FC",
-      "played": 13,
+      "played": 14,
       "won": 5,
       "draw": 3,
-      "lost": 5,
-      "goalDiff": 0,
+      "lost": 6,
+      "goalDiff": -2,
       "points": 18,
       "prevRank": 10
     },
@@ -355,6 +355,17 @@
     },
     {
       "rank": 13,
+      "team": "PSIM Yogyakarta",
+      "played": 14,
+      "won": 4,
+      "draw": 3,
+      "lost": 7,
+      "goalDiff": -5,
+      "points": 15,
+      "prevRank": 16
+    },
+    {
+      "rank": 14,
       "team": "Persik Kediri",
       "played": 13,
       "won": 4,
@@ -365,7 +376,7 @@
       "prevRank": 13
     },
     {
-      "rank": 14,
+      "rank": 15,
       "team": "Persebaya",
       "played": 14,
       "won": 3,
@@ -376,7 +387,7 @@
       "prevRank": 14
     },
     {
-      "rank": 15,
+      "rank": 16,
       "team": "Garudayaksa FC",
       "played": 14,
       "won": 4,
@@ -385,17 +396,6 @@
       "goalDiff": -17,
       "points": 14,
       "prevRank": 15
-    },
-    {
-      "rank": 16,
-      "team": "PSIM Yogyakarta",
-      "played": 13,
-      "won": 3,
-      "draw": 3,
-      "lost": 7,
-      "goalDiff": -7,
-      "points": 12,
-      "prevRank": 16
     },
     {
       "rank": 17,
