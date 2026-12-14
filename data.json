@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797257215278,
+  "lastUpdated": 1797257589164,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -105,8 +105,8 @@
       "homeTeam": "Persib Bandung",
       "awayTeam": "PSS Sleman",
       "scoreOrTime": "4 - 2",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 18
@@ -256,6 +256,17 @@
     },
     {
       "rank": 4,
+      "team": "Persib Bandung",
+      "played": 13,
+      "won": 8,
+      "draw": 1,
+      "lost": 4,
+      "goalDiff": 10,
+      "points": 25,
+      "prevRank": 6
+    },
+    {
+      "rank": 5,
       "team": "Madura United",
       "played": 14,
       "won": 7,
@@ -266,7 +277,7 @@
       "prevRank": 4
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Bali United",
       "played": 14,
       "won": 7,
@@ -275,17 +286,6 @@
       "goalDiff": 15,
       "points": 23,
       "prevRank": 5
-    },
-    {
-      "rank": 6,
-      "team": "Persib Bandung",
-      "played": 12,
-      "won": 7,
-      "draw": 1,
-      "lost": 4,
-      "goalDiff": 8,
-      "points": 22,
-      "prevRank": 6
     },
     {
       "rank": 7,
@@ -400,11 +400,11 @@
     {
       "rank": 17,
       "team": "PSS Sleman",
-      "played": 13,
+      "played": 14,
       "won": 2,
       "draw": 2,
-      "lost": 9,
-      "goalDiff": -10,
+      "lost": 10,
+      "goalDiff": -12,
       "points": 8,
       "prevRank": 17
     },
