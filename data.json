@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 14",
-  "lastUpdated": 1797256574432,
+  "lastUpdated": 1797256639374,
   "matches": [
     {
       "date": "Sabtu, 12 Des",
@@ -93,8 +93,8 @@
       "homeTeam": "Persik Kediri",
       "awayTeam": "Persijap Jepara",
       "scoreOrTime": "4 - 1",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
@@ -344,6 +344,17 @@
     },
     {
       "rank": 12,
+      "team": "Persik Kediri",
+      "played": 14,
+      "won": 5,
+      "draw": 2,
+      "lost": 7,
+      "goalDiff": -2,
+      "points": 17,
+      "prevRank": 13
+    },
+    {
+      "rank": 13,
       "team": "Isenmulang Kalteng",
       "played": 14,
       "won": 5,
@@ -354,7 +365,7 @@
       "prevRank": 12
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "PSIM Yogyakarta",
       "played": 14,
       "won": 4,
@@ -363,17 +374,6 @@
       "goalDiff": -5,
       "points": 15,
       "prevRank": 16
-    },
-    {
-      "rank": 14,
-      "team": "Persik Kediri",
-      "played": 13,
-      "won": 4,
-      "draw": 2,
-      "lost": 7,
-      "goalDiff": -5,
-      "points": 14,
-      "prevRank": 13
     },
     {
       "rank": 15,
@@ -411,11 +411,11 @@
     {
       "rank": 18,
       "team": "Persijap Jepara",
-      "played": 13,
+      "played": 14,
       "won": 0,
       "draw": 2,
-      "lost": 11,
-      "goalDiff": -20,
+      "lost": 12,
+      "goalDiff": -23,
       "points": 2,
       "prevRank": 18
     }
