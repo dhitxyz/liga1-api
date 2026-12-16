@@ -1,16 +1,16 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797416360334,
+  "lastUpdated": 1797416853632,
   "matches": [
     {
       "date": "Rabu, 16 Des",
       "isoDate": "2026-12-16",
       "homeTeam": "Persija Jakarta",
       "awayTeam": "Madura United",
-      "scoreOrTime": "2 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "1 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 10
@@ -223,6 +223,17 @@
   "standings": [
     {
       "rank": 1,
+      "team": "Persija Jakarta",
+      "played": 15,
+      "won": 10,
+      "draw": 2,
+      "lost": 3,
+      "goalDiff": 18,
+      "points": 32,
+      "prevRank": 2
+    },
+    {
+      "rank": 2,
       "team": "Dewa United",
       "played": 14,
       "won": 9,
@@ -231,17 +242,6 @@
       "goalDiff": 15,
       "points": 30,
       "prevRank": 1
-    },
-    {
-      "rank": 2,
-      "team": "Persija Jakarta",
-      "played": 14,
-      "won": 9,
-      "draw": 2,
-      "lost": 3,
-      "goalDiff": 17,
-      "points": 29,
-      "prevRank": 2
     },
     {
       "rank": 3,
@@ -268,11 +268,11 @@
     {
       "rank": 5,
       "team": "Madura United",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "draw": 3,
-      "lost": 4,
-      "goalDiff": 6,
+      "lost": 5,
+      "goalDiff": 5,
       "points": 24,
       "prevRank": 5
     },
