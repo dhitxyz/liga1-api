@@ -1,15 +1,15 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797392461645,
+  "lastUpdated": 1797409823909,
   "matches": [
     {
       "date": "Rabu, 16 Des",
       "isoDate": "2026-12-16",
       "homeTeam": "Persija Jakarta",
       "awayTeam": "Madura United",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
