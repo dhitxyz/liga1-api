@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797585580479,
+  "lastUpdated": 1797592478817,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -44,9 +44,9 @@
       "isoDate": "2026-12-18",
       "homeTeam": "Persik Kediri",
       "awayTeam": "Java United",
-      "scoreOrTime": "2 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "2 - 1",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 13
@@ -56,9 +56,9 @@
       "isoDate": "2026-12-18",
       "homeTeam": "PSS Sleman",
       "awayTeam": "Persijap Jepara",
-      "scoreOrTime": "1 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "2 - 1",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 14
@@ -290,11 +290,11 @@
     {
       "rank": 7,
       "team": "Java United",
-      "played": 14,
+      "played": 15,
       "won": 6,
       "draw": 5,
-      "lost": 3,
-      "goalDiff": 6,
+      "lost": 4,
+      "goalDiff": 5,
       "points": 21,
       "prevRank": 7
     },
@@ -322,6 +322,17 @@
     },
     {
       "rank": 10,
+      "team": "Persik Kediri",
+      "played": 15,
+      "won": 6,
+      "draw": 2,
+      "lost": 7,
+      "goalDiff": -1,
+      "points": 20,
+      "prevRank": 12
+    },
+    {
+      "rank": 11,
       "team": "Arema FC",
       "played": 14,
       "won": 5,
@@ -332,7 +343,7 @@
       "prevRank": 10
     },
     {
-      "rank": 11,
+      "rank": 12,
       "team": "PSM Makassar",
       "played": 15,
       "won": 4,
@@ -341,17 +352,6 @@
       "goalDiff": -6,
       "points": 18,
       "prevRank": 11
-    },
-    {
-      "rank": 12,
-      "team": "Persik Kediri",
-      "played": 14,
-      "won": 5,
-      "draw": 2,
-      "lost": 7,
-      "goalDiff": -2,
-      "points": 17,
-      "prevRank": 12
     },
     {
       "rank": 13,
@@ -400,22 +400,22 @@
     {
       "rank": 17,
       "team": "PSS Sleman",
-      "played": 14,
-      "won": 2,
+      "played": 15,
+      "won": 3,
       "draw": 2,
       "lost": 10,
-      "goalDiff": -12,
-      "points": 8,
+      "goalDiff": -11,
+      "points": 11,
       "prevRank": 17
     },
     {
       "rank": 18,
       "team": "Persijap Jepara",
-      "played": 14,
+      "played": 15,
       "won": 0,
       "draw": 2,
-      "lost": 12,
-      "goalDiff": -23,
+      "lost": 13,
+      "goalDiff": -24,
       "points": 2,
       "prevRank": 18
     }
