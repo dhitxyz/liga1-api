@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797571495453,
+  "lastUpdated": 1797582633521,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -44,8 +44,8 @@
       "isoDate": "2026-12-18",
       "homeTeam": "Persik Kediri",
       "awayTeam": "Java United",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
@@ -56,8 +56,8 @@
       "isoDate": "2026-12-18",
       "homeTeam": "PSS Sleman",
       "awayTeam": "Persijap Jepara",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
