@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797592478817,
+  "lastUpdated": 1797600026370,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -68,8 +68,8 @@
       "isoDate": "2026-12-18",
       "homeTeam": "Persita",
       "awayTeam": "Persebaya",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
+      "scoreOrTime": "1 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
@@ -80,8 +80,8 @@
       "isoDate": "2026-12-18",
       "homeTeam": "Bali United",
       "awayTeam": "PSIM Yogyakarta",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
+      "scoreOrTime": "3 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
