@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797601293185,
+  "lastUpdated": 1797602251193,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -69,8 +69,8 @@
       "homeTeam": "Persita",
       "awayTeam": "Persebaya",
       "scoreOrTime": "1 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 15
@@ -246,12 +246,12 @@
     {
       "rank": 3,
       "team": "Persita",
-      "played": 14,
-      "won": 8,
+      "played": 15,
+      "won": 9,
       "draw": 4,
       "lost": 2,
-      "goalDiff": 11,
-      "points": 28,
+      "goalDiff": 12,
+      "points": 31,
       "prevRank": 3
     },
     {
@@ -389,11 +389,11 @@
     {
       "rank": 16,
       "team": "Persebaya",
-      "played": 14,
+      "played": 15,
       "won": 3,
       "draw": 5,
-      "lost": 6,
-      "goalDiff": -5,
+      "lost": 7,
+      "goalDiff": -6,
       "points": 14,
       "prevRank": 15
     },
