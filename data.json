@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797602251193,
+  "lastUpdated": 1797603451412,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -81,8 +81,8 @@
       "homeTeam": "Bali United",
       "awayTeam": "PSIM Yogyakarta",
       "scoreOrTime": "3 - 2",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 16
@@ -256,6 +256,17 @@
     },
     {
       "rank": 4,
+      "team": "Bali United",
+      "played": 15,
+      "won": 8,
+      "draw": 2,
+      "lost": 5,
+      "goalDiff": 16,
+      "points": 26,
+      "prevRank": 6
+    },
+    {
+      "rank": 5,
       "team": "Persib Bandung",
       "played": 13,
       "won": 8,
@@ -266,7 +277,7 @@
       "prevRank": 4
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Madura United",
       "played": 15,
       "won": 7,
@@ -275,17 +286,6 @@
       "goalDiff": 5,
       "points": 24,
       "prevRank": 5
-    },
-    {
-      "rank": 6,
-      "team": "Bali United",
-      "played": 14,
-      "won": 7,
-      "draw": 2,
-      "lost": 5,
-      "goalDiff": 15,
-      "points": 23,
-      "prevRank": 6
     },
     {
       "rank": 7,
@@ -378,11 +378,11 @@
     {
       "rank": 15,
       "team": "PSIM Yogyakarta",
-      "played": 14,
+      "played": 15,
       "won": 4,
       "draw": 3,
-      "lost": 7,
-      "goalDiff": -5,
+      "lost": 8,
+      "goalDiff": -6,
       "points": 15,
       "prevRank": 14
     },
