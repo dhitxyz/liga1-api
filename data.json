@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797755447585,
+  "lastUpdated": 1797755694374,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -104,7 +104,7 @@
       "isoDate": "2026-12-20",
       "homeTeam": "Arema FC",
       "awayTeam": "Persib Bandung",
-      "scoreOrTime": "0 - 0",
+      "scoreOrTime": "1 - 0",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
