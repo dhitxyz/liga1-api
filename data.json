@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797742919609,
+  "lastUpdated": 1797755447585,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -92,8 +92,8 @@
       "isoDate": "2026-12-20",
       "homeTeam": "Bhayangkara FC",
       "awayTeam": "Borneo FC",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
@@ -104,8 +104,8 @@
       "isoDate": "2026-12-20",
       "homeTeam": "Arema FC",
       "awayTeam": "Persib Bandung",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
