@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797776830587,
+  "lastUpdated": 1797785324263,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -95,7 +95,7 @@
       "scoreOrTime": "1 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 17
     },
@@ -107,7 +107,7 @@
       "scoreOrTime": "3 - 6",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 18
     },
@@ -117,9 +117,9 @@
       "homeTeam": "Isenmulang Kalteng",
       "awayTeam": "PSM Makassar",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 1
     },
