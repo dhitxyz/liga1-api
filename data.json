@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797762396869,
+  "lastUpdated": 1797763213189,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -93,8 +93,8 @@
       "homeTeam": "Bhayangkara FC",
       "awayTeam": "Borneo FC",
       "scoreOrTime": "1 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 17
@@ -289,6 +289,17 @@
     },
     {
       "rank": 7,
+      "team": "Bhayangkara FC",
+      "played": 15,
+      "won": 5,
+      "draw": 8,
+      "lost": 2,
+      "goalDiff": 1,
+      "points": 23,
+      "prevRank": 9
+    },
+    {
+      "rank": 8,
       "team": "Java United",
       "played": 15,
       "won": 6,
@@ -299,26 +310,15 @@
       "prevRank": 7
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": "Borneo FC",
-      "played": 13,
+      "played": 14,
       "won": 6,
       "draw": 2,
-      "lost": 5,
-      "goalDiff": 1,
-      "points": 20,
-      "prevRank": 8
-    },
-    {
-      "rank": 9,
-      "team": "Bhayangkara FC",
-      "played": 14,
-      "won": 4,
-      "draw": 8,
-      "lost": 2,
+      "lost": 6,
       "goalDiff": 0,
       "points": 20,
-      "prevRank": 9
+      "prevRank": 8
     },
     {
       "rank": 10,
