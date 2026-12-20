@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 15",
-  "lastUpdated": 1797763575675,
+  "lastUpdated": 1797763715333,
   "matches": [
     {
       "date": "Rabu, 16 Des",
@@ -105,8 +105,8 @@
       "homeTeam": "Arema FC",
       "awayTeam": "Persib Bandung",
       "scoreOrTime": "3 - 6",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 18
@@ -256,6 +256,17 @@
     },
     {
       "rank": 4,
+      "team": "Persib Bandung",
+      "played": 14,
+      "won": 9,
+      "draw": 1,
+      "lost": 4,
+      "goalDiff": 13,
+      "points": 28,
+      "prevRank": 4
+    },
+    {
+      "rank": 5,
       "team": "Bali United",
       "played": 15,
       "won": 8,
@@ -264,17 +275,6 @@
       "goalDiff": 16,
       "points": 26,
       "prevRank": 6
-    },
-    {
-      "rank": 5,
-      "team": "Persib Bandung",
-      "played": 13,
-      "won": 8,
-      "draw": 1,
-      "lost": 4,
-      "goalDiff": 10,
-      "points": 25,
-      "prevRank": 4
     },
     {
       "rank": 6,
@@ -334,11 +334,11 @@
     {
       "rank": 11,
       "team": "Arema FC",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "draw": 3,
-      "lost": 6,
-      "goalDiff": -2,
+      "lost": 7,
+      "goalDiff": -5,
       "points": 18,
       "prevRank": 10
     },
