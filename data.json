@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1797934126891,
+  "lastUpdated": 1797934597790,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -20,7 +20,7 @@
       "isoDate": "2026-12-22",
       "homeTeam": "Dewa United",
       "awayTeam": "Bali United",
-      "scoreOrTime": "0 - 1",
+      "scoreOrTime": "1 - 1",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
@@ -32,7 +32,7 @@
       "isoDate": "2026-12-22",
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "Garudayaksa FC",
-      "scoreOrTime": "2 - 1",
+      "scoreOrTime": "3 - 1",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
@@ -44,7 +44,7 @@
       "isoDate": "2026-12-22",
       "homeTeam": "Java United",
       "awayTeam": "PSS Sleman",
-      "scoreOrTime": "2 - 1",
+      "scoreOrTime": "2 - 2",
       "status": "LIVE",
       "isFinished": false,
       "isToday": true,
