@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1797954584600,
+  "lastUpdated": 1797974728675,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -23,7 +23,7 @@
       "scoreOrTime": "1 - 1",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 11
     },
@@ -35,7 +35,7 @@
       "scoreOrTime": "3 - 1",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 12
     },
@@ -47,7 +47,7 @@
       "scoreOrTime": "3 - 3",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 13
     },
@@ -59,7 +59,7 @@
       "scoreOrTime": "1 - 4",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 14
     },
@@ -71,7 +71,7 @@
       "scoreOrTime": "0 - 2",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 15
     },
@@ -81,9 +81,9 @@
       "homeTeam": "Madura United",
       "awayTeam": "Persita",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 16
     },
@@ -93,9 +93,9 @@
       "homeTeam": "Persib Bandung",
       "awayTeam": "Bhayangkara FC",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
     },
