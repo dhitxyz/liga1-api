@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1797943044810,
+  "lastUpdated": 1797954584600,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -56,9 +56,9 @@
       "isoDate": "2026-12-22",
       "homeTeam": "Persijap Jepara",
       "awayTeam": "Persija Jakarta",
-      "scoreOrTime": "0 - 1",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "1 - 4",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 14
@@ -69,8 +69,8 @@
       "homeTeam": "Persebaya",
       "awayTeam": "Persik Kediri",
       "scoreOrTime": "0 - 2",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 15
@@ -223,6 +223,17 @@
   "standings": [
     {
       "rank": 1,
+      "team": "Persija Jakarta",
+      "played": 16,
+      "won": 11,
+      "draw": 2,
+      "lost": 3,
+      "goalDiff": 21,
+      "points": 35,
+      "prevRank": 2
+    },
+    {
+      "rank": 2,
       "team": "Dewa United",
       "played": 16,
       "won": 10,
@@ -231,17 +242,6 @@
       "goalDiff": 16,
       "points": 34,
       "prevRank": 1
-    },
-    {
-      "rank": 2,
-      "team": "Persija Jakarta",
-      "played": 15,
-      "won": 10,
-      "draw": 2,
-      "lost": 3,
-      "goalDiff": 18,
-      "points": 32,
-      "prevRank": 2
     },
     {
       "rank": 3,
@@ -289,6 +289,17 @@
     },
     {
       "rank": 7,
+      "team": "Persik Kediri",
+      "played": 16,
+      "won": 7,
+      "draw": 2,
+      "lost": 7,
+      "goalDiff": 1,
+      "points": 23,
+      "prevRank": 10
+    },
+    {
+      "rank": 8,
       "team": "Bhayangkara FC",
       "played": 15,
       "won": 5,
@@ -299,7 +310,7 @@
       "prevRank": 7
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": "Java United",
       "played": 16,
       "won": 6,
@@ -310,7 +321,7 @@
       "prevRank": 8
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Borneo FC",
       "played": 14,
       "won": 6,
@@ -319,17 +330,6 @@
       "goalDiff": 0,
       "points": 20,
       "prevRank": 9
-    },
-    {
-      "rank": 10,
-      "team": "Persik Kediri",
-      "played": 15,
-      "won": 6,
-      "draw": 2,
-      "lost": 7,
-      "goalDiff": -1,
-      "points": 20,
-      "prevRank": 10
     },
     {
       "rank": 11,
@@ -389,11 +389,11 @@
     {
       "rank": 16,
       "team": "Persebaya",
-      "played": 15,
+      "played": 16,
       "won": 3,
       "draw": 5,
-      "lost": 7,
-      "goalDiff": -6,
+      "lost": 8,
+      "goalDiff": -8,
       "points": 14,
       "prevRank": 16
     },
@@ -411,11 +411,11 @@
     {
       "rank": 18,
       "team": "Persijap Jepara",
-      "played": 15,
+      "played": 16,
       "won": 0,
       "draw": 2,
-      "lost": 13,
-      "goalDiff": -24,
+      "lost": 14,
+      "goalDiff": -27,
       "points": 2,
       "prevRank": 18
     }
