@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1798019243024,
+  "lastUpdated": 1798022764448,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -80,9 +80,9 @@
       "isoDate": "2026-12-23",
       "homeTeam": "Madura United",
       "awayTeam": "Persita",
-      "scoreOrTime": "1 - 3",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "1 - 1",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 16
@@ -246,12 +246,12 @@
     {
       "rank": 3,
       "team": "Persita",
-      "played": 15,
+      "played": 16,
       "won": 9,
-      "draw": 4,
+      "draw": 5,
       "lost": 2,
       "goalDiff": 12,
-      "points": 31,
+      "points": 32,
       "prevRank": 3
     },
     {
@@ -279,12 +279,12 @@
     {
       "rank": 6,
       "team": "Madura United",
-      "played": 15,
+      "played": 16,
       "won": 7,
-      "draw": 3,
+      "draw": 4,
       "lost": 5,
       "goalDiff": 5,
-      "points": 24,
+      "points": 25,
       "prevRank": 6
     },
     {
