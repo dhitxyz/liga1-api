@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1798022764448,
+  "lastUpdated": 1798027246457,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -92,8 +92,8 @@
       "isoDate": "2026-12-23",
       "homeTeam": "Persib Bandung",
       "awayTeam": "Bhayangkara FC",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
