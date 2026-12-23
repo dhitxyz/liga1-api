@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1798028055495,
+  "lastUpdated": 1798034454352,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -93,8 +93,8 @@
       "homeTeam": "Persib Bandung",
       "awayTeam": "Bhayangkara FC",
       "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
@@ -257,12 +257,12 @@
     {
       "rank": 4,
       "team": "Persib Bandung",
-      "played": 14,
+      "played": 15,
       "won": 9,
-      "draw": 1,
+      "draw": 2,
       "lost": 4,
       "goalDiff": 13,
-      "points": 28,
+      "points": 29,
       "prevRank": 4
     },
     {
@@ -289,6 +289,17 @@
     },
     {
       "rank": 7,
+      "team": "Bhayangkara FC",
+      "played": 16,
+      "won": 5,
+      "draw": 9,
+      "lost": 2,
+      "goalDiff": 1,
+      "points": 24,
+      "prevRank": 7
+    },
+    {
+      "rank": 8,
       "team": "Persik Kediri",
       "played": 16,
       "won": 7,
@@ -297,17 +308,6 @@
       "goalDiff": 1,
       "points": 23,
       "prevRank": 10
-    },
-    {
-      "rank": 8,
-      "team": "Bhayangkara FC",
-      "played": 15,
-      "won": 5,
-      "draw": 8,
-      "lost": 2,
-      "goalDiff": 1,
-      "points": 23,
-      "prevRank": 7
     },
     {
       "rank": 9,
