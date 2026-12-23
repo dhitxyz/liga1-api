@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1798005696987,
+  "lastUpdated": 1798016800245,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -80,8 +80,8 @@
       "isoDate": "2026-12-23",
       "homeTeam": "Madura United",
       "awayTeam": "Persita",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 3",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
