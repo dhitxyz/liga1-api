@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1798092385343,
+  "lastUpdated": 1798101058044,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -104,8 +104,8 @@
       "isoDate": "2026-12-24",
       "homeTeam": "Borneo FC",
       "awayTeam": "Arema FC",
-      "scoreOrTime": "16:30",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "16:30",
