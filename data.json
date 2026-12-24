@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1798101058044,
+  "lastUpdated": 1798107865066,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -104,9 +104,9 @@
       "isoDate": "2026-12-24",
       "homeTeam": "Borneo FC",
       "awayTeam": "Arema FC",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "4 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 18
@@ -300,6 +300,17 @@
     },
     {
       "rank": 8,
+      "team": "Borneo FC",
+      "played": 15,
+      "won": 7,
+      "draw": 2,
+      "lost": 6,
+      "goalDiff": 4,
+      "points": 23,
+      "prevRank": 9
+    },
+    {
+      "rank": 9,
       "team": "Persik Kediri",
       "played": 16,
       "won": 7,
@@ -310,7 +321,7 @@
       "prevRank": 10
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Java United",
       "played": 16,
       "won": 6,
@@ -319,17 +330,6 @@
       "goalDiff": 5,
       "points": 22,
       "prevRank": 8
-    },
-    {
-      "rank": 10,
-      "team": "Borneo FC",
-      "played": 14,
-      "won": 6,
-      "draw": 2,
-      "lost": 6,
-      "goalDiff": 0,
-      "points": 20,
-      "prevRank": 9
     },
     {
       "rank": 11,
@@ -356,11 +356,11 @@
     {
       "rank": 13,
       "team": "Arema FC",
-      "played": 15,
+      "played": 16,
       "won": 5,
       "draw": 3,
-      "lost": 7,
-      "goalDiff": -5,
+      "lost": 8,
+      "goalDiff": -9,
       "points": 18,
       "prevRank": 11
     },
