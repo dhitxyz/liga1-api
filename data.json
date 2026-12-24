@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 16",
-  "lastUpdated": 1798126771323,
+  "lastUpdated": 1798129476220,
   "matches": [
     {
       "date": "Senin, 21 Des",
@@ -107,7 +107,7 @@
       "scoreOrTime": "4 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 18
     },
