@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798213205404,
+  "lastUpdated": 1798215895602,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -9,9 +9,9 @@
       "homeTeam": "Java United",
       "awayTeam": "Dewa United",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 11
     },
@@ -21,9 +21,9 @@
       "homeTeam": "Bali United",
       "awayTeam": "Persebaya",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 12
     },
@@ -33,9 +33,9 @@
       "homeTeam": "Persijap Jepara",
       "awayTeam": "PSM Makassar",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 13
     },
@@ -45,9 +45,9 @@
       "homeTeam": "PSS Sleman",
       "awayTeam": "Persija Jakarta",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 14
     },
@@ -57,9 +57,9 @@
       "homeTeam": "Garudayaksa FC",
       "awayTeam": "Isenmulang Kalteng",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 15
     },
