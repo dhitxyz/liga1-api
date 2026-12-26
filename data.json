@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798286435261,
+  "lastUpdated": 1798293647538,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -56,9 +56,9 @@
       "isoDate": "2026-12-26",
       "homeTeam": "Garudayaksa FC",
       "awayTeam": "Isenmulang Kalteng",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "0 - 1",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 15
@@ -345,6 +345,17 @@
     },
     {
       "rank": 11,
+      "team": "Isenmulang Kalteng",
+      "played": 17,
+      "won": 6,
+      "draw": 4,
+      "lost": 7,
+      "goalDiff": -10,
+      "points": 20,
+      "prevRank": 14
+    },
+    {
+      "rank": 12,
       "team": "PSM Makassar",
       "played": 16,
       "won": 4,
@@ -355,7 +366,7 @@
       "prevRank": 11
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "PSIM Yogyakarta",
       "played": 16,
       "won": 5,
@@ -366,7 +377,7 @@
       "prevRank": 12
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "Arema FC",
       "played": 16,
       "won": 5,
@@ -377,24 +388,13 @@
       "prevRank": 13
     },
     {
-      "rank": 14,
-      "team": "Isenmulang Kalteng",
-      "played": 16,
-      "won": 5,
-      "draw": 4,
-      "lost": 7,
-      "goalDiff": -11,
-      "points": 17,
-      "prevRank": 14
-    },
-    {
       "rank": 15,
       "team": "Garudayaksa FC",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "draw": 2,
-      "lost": 9,
-      "goalDiff": -18,
+      "lost": 10,
+      "goalDiff": -19,
       "points": 17,
       "prevRank": 15
     },
