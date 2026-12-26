@@ -1,16 +1,16 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798273843161,
+  "lastUpdated": 1798280843330,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
       "isoDate": "2026-12-26",
       "homeTeam": "Java United",
       "awayTeam": "Dewa United",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "0 - 5",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 11
@@ -235,6 +235,17 @@
   "standings": [
     {
       "rank": 1,
+      "team": "Dewa United",
+      "played": 17,
+      "won": 11,
+      "draw": 4,
+      "lost": 2,
+      "goalDiff": 21,
+      "points": 37,
+      "prevRank": 2
+    },
+    {
+      "rank": 2,
       "team": "Persija Jakarta",
       "played": 16,
       "won": 11,
@@ -243,17 +254,6 @@
       "goalDiff": 21,
       "points": 35,
       "prevRank": 1
-    },
-    {
-      "rank": 2,
-      "team": "Dewa United",
-      "played": 16,
-      "won": 10,
-      "draw": 4,
-      "lost": 2,
-      "goalDiff": 16,
-      "points": 34,
-      "prevRank": 2
     },
     {
       "rank": 3,
@@ -335,11 +335,11 @@
     {
       "rank": 10,
       "team": "Java United",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "draw": 6,
-      "lost": 4,
-      "goalDiff": 5,
+      "lost": 5,
+      "goalDiff": 0,
       "points": 22,
       "prevRank": 10
     },
