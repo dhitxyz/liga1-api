@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798281093360,
+  "lastUpdated": 1798281969147,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -20,9 +20,9 @@
       "isoDate": "2026-12-26",
       "homeTeam": "Bali United",
       "awayTeam": "Persebaya",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "4 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 12
@@ -268,6 +268,17 @@
     },
     {
       "rank": 4,
+      "team": "Bali United",
+      "played": 17,
+      "won": 9,
+      "draw": 3,
+      "lost": 5,
+      "goalDiff": 20,
+      "points": 30,
+      "prevRank": 5
+    },
+    {
+      "rank": 5,
       "team": "Persib Bandung",
       "played": 15,
       "won": 9,
@@ -276,17 +287,6 @@
       "goalDiff": 13,
       "points": 29,
       "prevRank": 4
-    },
-    {
-      "rank": 5,
-      "team": "Bali United",
-      "played": 16,
-      "won": 8,
-      "draw": 3,
-      "lost": 5,
-      "goalDiff": 16,
-      "points": 27,
-      "prevRank": 5
     },
     {
       "rank": 6,
@@ -401,11 +401,11 @@
     {
       "rank": 16,
       "team": "Persebaya",
-      "played": 16,
+      "played": 17,
       "won": 3,
       "draw": 5,
-      "lost": 8,
-      "goalDiff": -8,
+      "lost": 9,
+      "goalDiff": -12,
       "points": 14,
       "prevRank": 16
     },
