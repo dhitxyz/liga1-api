@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798380016386,
+  "lastUpdated": 1798382951345,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -81,8 +81,8 @@
       "homeTeam": "Persib Bandung",
       "awayTeam": "PSIM Yogyakarta",
       "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 17
@@ -268,6 +268,17 @@
     },
     {
       "rank": 4,
+      "team": "Persib Bandung",
+      "played": 16,
+      "won": 9,
+      "draw": 3,
+      "lost": 4,
+      "goalDiff": 13,
+      "points": 30,
+      "prevRank": 4
+    },
+    {
+      "rank": 5,
       "team": "Bali United",
       "played": 17,
       "won": 9,
@@ -276,17 +287,6 @@
       "goalDiff": 20,
       "points": 30,
       "prevRank": 5
-    },
-    {
-      "rank": 5,
-      "team": "Persib Bandung",
-      "played": 15,
-      "won": 9,
-      "draw": 2,
-      "lost": 4,
-      "goalDiff": 13,
-      "points": 29,
-      "prevRank": 4
     },
     {
       "rank": 6,
@@ -368,12 +368,12 @@
     {
       "rank": 13,
       "team": "PSIM Yogyakarta",
-      "played": 16,
+      "played": 17,
       "won": 5,
-      "draw": 3,
+      "draw": 4,
       "lost": 8,
       "goalDiff": -4,
-      "points": 18,
+      "points": 19,
       "prevRank": 12
     },
     {
