@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798360211039,
+  "lastUpdated": 1798370796830,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -68,9 +68,9 @@
       "isoDate": "2026-12-27",
       "homeTeam": "Bhayangkara FC",
       "awayTeam": "Persik Kediri",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "2 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 16
@@ -290,6 +290,17 @@
     },
     {
       "rank": 6,
+      "team": "Bhayangkara FC",
+      "played": 17,
+      "won": 6,
+      "draw": 9,
+      "lost": 2,
+      "goalDiff": 3,
+      "points": 27,
+      "prevRank": 7
+    },
+    {
+      "rank": 7,
       "team": "Madura United",
       "played": 16,
       "won": 7,
@@ -298,17 +309,6 @@
       "goalDiff": 5,
       "points": 25,
       "prevRank": 6
-    },
-    {
-      "rank": 7,
-      "team": "Bhayangkara FC",
-      "played": 16,
-      "won": 5,
-      "draw": 9,
-      "lost": 2,
-      "goalDiff": 1,
-      "points": 24,
-      "prevRank": 7
     },
     {
       "rank": 8,
@@ -324,11 +324,11 @@
     {
       "rank": 9,
       "team": "Persik Kediri",
-      "played": 16,
+      "played": 17,
       "won": 7,
       "draw": 2,
-      "lost": 7,
-      "goalDiff": 1,
+      "lost": 8,
+      "goalDiff": -1,
       "points": 23,
       "prevRank": 9
     },
