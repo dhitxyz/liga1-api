@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798384613445,
+  "lastUpdated": 1798390168986,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -71,7 +71,7 @@
       "scoreOrTime": "2 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "16:30",
       "fixtureOrder": 16
     },
@@ -83,7 +83,7 @@
       "scoreOrTime": "0 - 0",
       "status": "FT",
       "isFinished": true,
-      "isToday": true,
+      "isToday": false,
       "time": "20:00",
       "fixtureOrder": 17
     },
@@ -93,9 +93,9 @@
       "homeTeam": "Arema FC",
       "awayTeam": "Persita",
       "scoreOrTime": "16:30",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "16:30",
       "fixtureOrder": 18
     },
@@ -105,9 +105,9 @@
       "homeTeam": "Borneo FC",
       "awayTeam": "Madura United",
       "scoreOrTime": "20:00",
-      "status": "",
+      "status": "Hari Ini",
       "isFinished": false,
-      "isToday": false,
+      "isToday": true,
       "time": "20:00",
       "fixtureOrder": 19
     },
