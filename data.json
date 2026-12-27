@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798371877041,
+  "lastUpdated": 1798372829892,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -80,8 +80,8 @@
       "isoDate": "2026-12-27",
       "homeTeam": "Persib Bandung",
       "awayTeam": "PSIM Yogyakarta",
-      "scoreOrTime": "20:00",
-      "status": "Hari Ini",
+      "scoreOrTime": "0 - 0",
+      "status": "LIVE",
       "isFinished": false,
       "isToday": true,
       "time": "20:00",
