@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798465579619,
+  "lastUpdated": 1798466279880,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -104,9 +104,9 @@
       "isoDate": "2026-12-28",
       "homeTeam": "Borneo FC",
       "awayTeam": "Madura United",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "2 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "20:00",
       "fixtureOrder": 19
@@ -301,25 +301,25 @@
     },
     {
       "rank": 7,
-      "team": "Madura United",
+      "team": "Borneo FC",
       "played": 16,
-      "won": 7,
-      "draw": 4,
-      "lost": 5,
-      "goalDiff": 5,
-      "points": 25,
-      "prevRank": 6
+      "won": 8,
+      "draw": 2,
+      "lost": 6,
+      "goalDiff": 6,
+      "points": 26,
+      "prevRank": 8
     },
     {
       "rank": 8,
-      "team": "Borneo FC",
-      "played": 15,
+      "team": "Madura United",
+      "played": 17,
       "won": 7,
-      "draw": 2,
+      "draw": 4,
       "lost": 6,
-      "goalDiff": 4,
-      "points": 23,
-      "prevRank": 8
+      "goalDiff": 3,
+      "points": 25,
+      "prevRank": 6
     },
     {
       "rank": 9,
