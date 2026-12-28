@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 17",
-  "lastUpdated": 1798446634956,
+  "lastUpdated": 1798453668661,
   "matches": [
     {
       "date": "Sabtu, 26 Des",
@@ -92,9 +92,9 @@
       "isoDate": "2026-12-28",
       "homeTeam": "Arema FC",
       "awayTeam": "Persita",
-      "scoreOrTime": "0 - 0",
-      "status": "LIVE",
-      "isFinished": false,
+      "scoreOrTime": "1 - 0",
+      "status": "FT",
+      "isFinished": true,
       "isToday": true,
       "time": "16:30",
       "fixtureOrder": 18
@@ -258,11 +258,11 @@
     {
       "rank": 3,
       "team": "Persita",
-      "played": 16,
+      "played": 17,
       "won": 9,
       "draw": 5,
-      "lost": 2,
-      "goalDiff": 12,
+      "lost": 3,
+      "goalDiff": 11,
       "points": 32,
       "prevRank": 3
     },
@@ -356,6 +356,17 @@
     },
     {
       "rank": 12,
+      "team": "Arema FC",
+      "played": 17,
+      "won": 6,
+      "draw": 3,
+      "lost": 8,
+      "goalDiff": -8,
+      "points": 21,
+      "prevRank": 13
+    },
+    {
+      "rank": 13,
       "team": "Isenmulang Kalteng",
       "played": 17,
       "won": 6,
@@ -366,7 +377,7 @@
       "prevRank": 14
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "PSIM Yogyakarta",
       "played": 17,
       "won": 5,
@@ -375,17 +386,6 @@
       "goalDiff": -4,
       "points": 19,
       "prevRank": 12
-    },
-    {
-      "rank": 14,
-      "team": "Arema FC",
-      "played": 16,
-      "won": 5,
-      "draw": 3,
-      "lost": 8,
-      "goalDiff": -9,
-      "points": 18,
-      "prevRank": 13
     },
     {
       "rank": 15,
