@@ -1,7 +1,7 @@
 {
   "season": "2026/2027",
   "round": "Pekan 18",
-  "lastUpdated": 1798528134771,
+  "lastUpdated": 1798550895479,
   "matches": [
     {
       "date": "Kamis, 14 Jan",
@@ -162,8 +162,8 @@
     {
       "date": "Sabtu, 23 Jan",
       "isoDate": "2027-01-23",
-      "homeTeam": "Persib Bandung",
-      "awayTeam": "Madura United",
+      "homeTeam": "Isenmulang Kalteng",
+      "awayTeam": "Bali United",
       "scoreOrTime": "16:30",
       "status": "",
       "isFinished": false,
@@ -174,13 +174,13 @@
     {
       "date": "Sabtu, 23 Jan",
       "isoDate": "2027-01-23",
-      "homeTeam": "Isenmulang Kalteng",
-      "awayTeam": "Bali United",
-      "scoreOrTime": "16:30",
+      "homeTeam": "Persib Bandung",
+      "awayTeam": "Madura United",
+      "scoreOrTime": "20:00",
       "status": "",
       "isFinished": false,
       "isToday": false,
-      "time": "16:30",
+      "time": "20:00",
       "fixtureOrder": 5
     },
     {
@@ -198,8 +198,8 @@
     {
       "date": "Minggu, 24 Jan",
       "isoDate": "2027-01-24",
-      "homeTeam": "PSIM Yogyakarta",
-      "awayTeam": "Persebaya",
+      "homeTeam": "Persik Kediri",
+      "awayTeam": "Arema FC",
       "scoreOrTime": "16:30",
       "status": "",
       "isFinished": false,
@@ -210,13 +210,13 @@
     {
       "date": "Minggu, 24 Jan",
       "isoDate": "2027-01-24",
-      "homeTeam": "Persik Kediri",
-      "awayTeam": "Arema FC",
-      "scoreOrTime": "16:30",
+      "homeTeam": "PSIM Yogyakarta",
+      "awayTeam": "Persebaya",
+      "scoreOrTime": "20:00",
       "status": "",
       "isFinished": false,
       "isToday": false,
-      "time": "16:30",
+      "time": "20:00",
       "fixtureOrder": 8
     },
     {
